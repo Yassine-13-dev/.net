@@ -1,277 +1,234 @@
-*{
-    --bg:-webkit-linear-gradient(#9796f0,#fbc7d4);
+/* ==========================================================================
+   SMART LIFE FOREVER - Calendrier & Agenda
+   Palette thématique : Bleu Pétrole, Cyan Océan, Vert Vitalité, Orange Solaire
+   ========================================================================== */
 
-    transition:0.2s;
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
 
-    font-family:quicksand;
+:root {
+    --bg: linear-gradient(135deg, #0a334c 0%, #198ba5 50%, #6da513 100%);
+    --brand-navy: #0a334c;
+    --brand-cyan: #198ba5;
+    --brand-green: #6da513;
+    --brand-orange: #e57e1b;
+    --brand-orange-hover: #c9670d;
+    --bg-page: linear-gradient(135deg, #f0f7f4 0%, #e2efe9 100%);
+}
 
+* {
+    box-sizing: border-box;
+    transition: 0.25s ease;
+    font-family: 'Outfit', sans-serif;
 }
 
 body {
-
-    background:var(--bg);
-
-    background-size:100vw 100vh;
-
-    display:table-cell;
-
-    vertical-align:middle ;
-
-    height:100vh;
-
-    width:100vw;
-
-    margin:0;
-
-    overflow:hidden ;
-
-    user-select:none;
-
-    -webkit-tap-highlight-color:transparent ;
-
+    background: var(--bg-page);
+    background-size: 100vw 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    padding: 20px 10px;
 }
 
-.cont{
-
-    width:350px;
-
-    background:white;
-
-    box-shadow:0 0 20px 0 rgba(0,0,0,0.1);
-
-    padding:5px;
-
-    padding-bottom:15px;
-
-    transition:0.5s;
-
+.top-bar {
+    position: absolute;
+    top: 20px;
+    left: 20px;
 }
 
-.small{
-
-    transform:scale(0.7);
-
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: var(--brand-navy);
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 15px rgba(10, 51, 76, 0.12);
+    border: 1px solid #d0e5dc;
 }
 
-.lside{
-
-    margin-left:-200vw;
-
+.back-btn:hover {
+    background: var(--brand-orange);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(229, 126, 27, 0.35);
 }
 
-.rside{
-
-    margin-right:-200vw;
-
+.cont {
+    width: 370px;
+    max-width: 95vw;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(10, 51, 76, 0.15);
+    border: 1px solid #d2e7df;
+    border-top: 5px solid var(--brand-cyan);
+    padding: 15px;
+    padding-bottom: 20px;
+    transition: 0.4s ease;
+    margin-bottom: 25px;
 }
 
-.title{
-
-    padding:15px;
-
-    font-size:20px;
-
-    background:var(--bg);
-
-    background-clip:text;
-
-    -webkit-text-fill-color:transparent ;
-
-    font-weight:bold;
-
+.small {
+    transform: scale(0.7);
 }
 
-table{
-
-    width:100%;
-
-    font-size:13px;
-
-    text-align:center;
-
-    table-layout:fixed;
-
-    color:#aaa;
-
-    font-weight:bold;
-
-    border-spacing:5px;
-
+.lside {
+    margin-left: -200vw;
 }
 
-th{
-
-    color:#ccc;
-
+.rside {
+    margin-right: -200vw;
 }
 
-td{
-
-    border-radius:50%;
-
+.title {
+    padding: 16px;
+    font-size: 20px;
+    background: var(--bg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    text-align: center;
+    text-transform: capitalize;
 }
 
-.active_day{
-
-    color:#888;
-
-    position:relative;
-
+table {
+    width: 100%;
+    font-size: 14px;
+    text-align: center;
+    table-layout: fixed;
+    color: #4a6370;
+    font-weight: 600;
+    border-spacing: 6px;
 }
 
-.active_day::after{
-
-    width:100%;
-
-    height:2px;
-
-    content:"";
-
-    background:-webkit-linear-gradient(left,#9796f0,#fbc7d4);
-
-    position:absolute ;
-
-    bottom:2px;
-
-    left:0;
-
+th {
+    color: #8da4b0;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 0;
+    text-transform: uppercase;
 }
 
-.active_date{
-
-    color:white;
-
-    background:var(--bg);
-
+td {
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 8px 0;
+    transition: 0.2s ease;
 }
 
-.focus{
-
-    box-shadow:0 0 0 1px white, 0 0 0 2px #999;
-
+td:hover {
+    background: #eef6f3;
+    color: var(--brand-navy);
 }
 
-#controls{
-
-    position:absolue;
-
-    bottom:0;
-
-    background:white;
-
-    display:inline-block ;
-
-    width:340px;
-
-    padding-bottom:5px;
-
-    padding-top:5px;
-
-    margin:0;
-
-    box-shadow:0 0 20px 0 rgba(0,0,0,0.1);
-
-    padding:10px;
-
+.active_day {
+    color: var(--brand-navy);
+    font-weight: 700;
+    position: relative;
 }
 
-#change{
-
-    background:var(--bg);
-
-    color:white;
-
-    outline:none;
-
-    padding:10px;
-
-    margin-bottom:5px;
-
-    font-weight:bold;
-
-    border:none;
-
-    outline:none;
-
-    box-shadow:0 0 5px 0 rgba(0,0,0,0.3);
-
+.active_day::after {
+    width: 100%;
+    height: 3px;
+    content: "";
+    background: linear-gradient(to right, var(--brand-cyan), var(--brand-orange));
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    border-radius: 2px;
 }
 
-#change:active{
-
-    box-shadow:inset 0 0 5px 0 rgba(0,0,0,0.3);
-
+.active_date {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-orange-hover) 100%) !important;
+    box-shadow: 0 4px 10px rgba(229, 126, 27, 0.4);
+    font-weight: 700;
 }
 
-select{
-
-    background:white;
-
-    color:grey;
-
-    text-align:center;
-
-    border:0.5px solid silver;
-
-    outline:none;
-
-    font-weight:bold;
-
-    padding:5px;
-
-    width:150px;
-
-    transition:0.5s;
-
+.focus {
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--brand-cyan);
 }
 
-input{
-
-    width:130px;
-
-    outline-style:none;
-
-    padding:5px;
-
-    padding-left:10px;
-
-    padding-right:10px;
-
-    border:0.5px solid silver;
-
-    margin:5px;
-
-    margin-right:0;
-
-    transition:0.5s;
-
-    margin-bottom:20px;
-
-    color:grey;
-
+#controls {
+    background: #ffffff;
+    display: inline-block;
+    width: 370px;
+    max-width: 95vw;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(10, 51, 76, 0.12);
+    border: 1px solid #d2e7df;
+    padding: 20px 15px;
+    text-align: center;
 }
 
-::placeholder{
-
-    color:#ccc;
-
+#change {
+    background: linear-gradient(135deg, var(--brand-cyan) 0%, var(--brand-navy) 100%);
+    color: #ffffff;
+    outline: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(25, 139, 165, 0.35);
+    cursor: pointer;
 }
 
-input:focus,select:focus{
-
-    box-shadow:0 0 5px 0 #0af;
-
+#change:hover {
+    background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-orange-hover) 100%);
+    box-shadow: 0 6px 18px rgba(229, 126, 27, 0.45);
+    transform: translateY(-2px);
 }
 
-.swal-container{
-
-    background:red;
-
+#change:active {
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+    transform: translateY(0);
 }
 
-center>*{
-
-    border-radius:15px;
-
+select {
+    background: #f7faf8;
+    color: var(--brand-navy);
+    text-align: center;
+    border: 1.5px solid #d0e5dc;
+    border-radius: 12px;
+    outline: none;
+    font-weight: 600;
+    padding: 9px 12px;
+    width: 160px;
+    margin: 5px;
+    cursor: pointer;
 }
 
+input {
+    width: 140px;
+    outline-style: none;
+    padding: 9px 12px;
+    border: 1.5px solid #d0e5dc;
+    border-radius: 12px;
+    background: #f7faf8;
+    margin: 5px;
+    color: var(--brand-navy);
+    font-weight: 600;
+}
+
+::placeholder {
+    color: #9cb5c2;
+}
+
+input:focus, select:focus {
+    border-color: var(--brand-cyan);
+    box-shadow: 0 0 0 3px rgba(25, 139, 165, 0.2);
+    background: #ffffff;
+}

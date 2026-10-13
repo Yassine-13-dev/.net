@@ -1,137 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Galerie Photos - SMART LIFE FOREVER</title>
+    <title>Notre Équipe &amp; Galerie Photos - SMART LIFE FOREVER</title>
 
     <!-- Bootstrap CSS -->
-
     <link href="bootstrap.min.css" rel="stylesheet">
 
-    <style>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-        body {
-
-            background-color: #f8f9fa;
-
-            color: #343a40;
-
-        }
-
-        .gallery-title {
-
-            text-align: center;
-
-            margin-top: 20px;
-
-            margin-bottom: 40px;
-
-            font-size: 2.5rem;
-
-            font-weight: bold;
-
-            color: #007bff;
-
-        }
-
-        .gallery-container {
-
-            padding: 20px;
-
-        }
-
-        .gallery-item img {
-
-            width: 100%;
-
-            height: auto;
-
-            border-radius: 10px;
-
-            transition: transform 0.3s ease-in-out;
-
-        }
-
-        .gallery-item img:hover {
-
-            transform: scale(1.05);
-
-        }
-
-    </style>
-
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Titre de la galerie -->
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="Logo SMART LIFE FOREVER">
+                <span>SMART LIFE <span class="brand-forever">FOREVER</span></span>
+            </a>
 
-    <div class="gallery-title">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        Galerie Photos
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="apropos.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="emploi.html">Emploi & Stages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="personnel.html">Équipe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="calendrier.html">Mon Agenda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    </div>
+    <!-- Subpage Header -->
+    <header class="subpage-header" style="margin-top: 75px;">
+        <div class="container">
+            <h1>Notre Équipe &amp; Galerie</h1>
+            <p class="sub-tagline">Les visages, l'énergie et les talents au cœur de notre succès</p>
+        </div>
+    </header>
 
-    <!-- Conteneur de la galerie -->
-
-    <div class="container gallery-container">
-
+    <!-- Main Content -->
+    <main class="container gallery-container my-3">
         <div class="row g-4">
-
             <!-- Première ligne d'images -->
-
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image1.jpg" alt="Photo 1">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="image1.jpg" alt="Collaborateur SMART LIFE FOREVER" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">Engagement &amp; Professionnalisme</h6>
+                    </div>
+                </div>
             </div>
 
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image2.jpg" alt="Photo 2">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="image2.jpg" alt="Équipe en action" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">Travail d'Équipe &amp; Cohésion</h6>
+                    </div>
+                </div>
             </div>
 
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image3.jpg" alt="Photo 3">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="image3.jpg" alt="Moment d'échange" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">Dynamisme &amp; Innovation</h6>
+                    </div>
+                </div>
             </div>
 
             <!-- Deuxième ligne d'images -->
-
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image1.jpg" alt="Photo 4">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="photo1.jpg" alt="Session d'apprentissage" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">Apprentissage &amp; Partage</h6>
+                    </div>
+                </div>
             </div>
 
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image2.jpg" alt="Photo 5">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="photo2.jpg" alt="Atelier de travail" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">Leadership &amp; Rigueur</h6>
+                    </div>
+                </div>
             </div>
 
-            <div class="col-md-4 col-sm-6 gallery-item">
-
-                <img src="image3.jpg" alt="Photo 6">
-
+            <div class="col-lg-4 col-md-6 gallery-item">
+                <div class="card h-100 p-2">
+                    <img src="personnel.jpg" alt="Portrait d'équipe" class="gallery-photo">
+                    <div class="card-body text-center p-3">
+                        <h6 class="card-title mb-0">La Famille SMART LIFE</h6>
+                    </div>
+                </div>
             </div>
-
         </div>
 
-    </div>
+        <div class="text-center my-5">
+            <a href="index.html" class="btn btn-primary me-2"><i class="bi bi-house-door-fill me-1"></i> Retour à l'accueil</a>
+            <a href="emploi.html" class="btn btn-brand-orange"><i class="bi bi-person-plus-fill me-1"></i> Rejoindre notre équipe</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div id="contact">
+                <p><i class="bi bi-telephone-fill"></i> <strong>Téléphone :</strong> +237 675 88 32 75 / +237 697 08 55 15</p>
+                <p><i class="bi bi-geo-alt-fill"></i> <strong>Adresse :</strong> Ngaoundéré, Cameroun</p>
+                <p><i class="bi bi-envelope-fill"></i> <strong>E-mail :</strong> boningkange@gmail.com</p>
+            </div>
+            <div id="policy">
+                <p>
+                    <a href="politique.html" class="text-white text-decoration-underline me-3">Politiques & Confidentialité</a>
+                    | &copy; 2025 <strong>SMART LIFE FOREVER</strong>. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
 
     <!-- Bootstrap JS -->
-
     <script src="bootstrap.bundle.min.js"></script>
 
 </body>
 
 </html>
-

@@ -1,69 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
-    <head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Agenda - SMART LIFE FOREVER</title>
 
-        <title>Page Title</title>
+    <link href="calendrier.css" rel="stylesheet">
+    <script src="calendrier.js" defer></script>
+</head>
 
-         <script src="calendrier.js"></script>
+<body>
 
-         <link href="calendrier.css" rel="stylesheet">
+    <div class="top-bar">
+        <a href="index.html" class="back-btn">← Retour au site</a>
+    </div>
 
-    </head>
+    <center id="controls">
+        <div style="font-size: 1.15rem; font-weight: 700; color: #0a334c; margin-bottom: 12px;">
+            Agenda SMART LIFE FOREVER
+        </div>
+        <select id="month">
+            <option disabled>Choisir un mois</option>
+            <option selected>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+            <option>July</option>
+            <option>August</option>
+            <option>September</option>
+            <option>October</option>
+            <option>November</option>
+            <option>December</option>
+        </select>
 
-    <body>
+        <input type="number" placeholder="Année" id="year">
+        <br>
+        <button id="change">Afficher le calendrier</button>
+    </center>
 
-        <center>
-
-        
-
-        </center><br>
-
-        <center>
-
-        <center id="controls">
-
-            <select id="month">
-
-                <option disabled>Select month</option>
-
-                <option selected>January</option>
-
-                <option>February</option>
-
-                <option>March</option>
-
-                <option>April</option>
-
-                <option>May</option>
-
-                <option>June</option>
-
-                <option>July</option>
-
-                <option>August</option>
-
-                <option>September</option>
-
-                <option>October</option>
-
-                <option>November</option>
-
-                <option>December</option>
-
-            </select>
-
-            <input type="number" placeholder="Input Year" id="year">
-
-            <br>
-
-            <button id="change">Show Calendar</button>
-
-        </center>
-
-        </center>
-
-    </body>
+</body>
 
 </html>
-

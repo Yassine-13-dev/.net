@@ -1,192 +1,146 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stages &amp; Formations - SMART LIFE FOREVER</title>
 
-    <title>Stages & Formations -SMART LIFE FOREVER</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap.min.css">
 
-    <style>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-        body {
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            font-family: Arial, sans-serif;
+<body>
 
-            line-height: 1.6;
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="Logo SMART LIFE FOREVER">
+                <span>SMART LIFE <span class="brand-forever">FOREVER</span></span>
+            </a>
 
-            margin: 0;
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-            padding: 0;
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="apropos.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="emploi.html">Emploi & Stages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="personnel.html">Équipe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="calendrier.html">Mon Agenda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-        }
+    <!-- Subpage Header -->
+    <header class="subpage-header" style="margin-top: 75px;">
+        <div class="container">
+            <h1>Formations, Stages &amp; Emploi</h1>
+            <p class="sub-tagline">Construisez votre avenir professionnel avec nous</p>
+        </div>
+    </header>
 
-        header {
+    <!-- Main Content -->
+    <main class="container my-4">
+        <div class="content-section">
+            <div class="row align-items-center mb-4">
+                <div class="col-md-5 text-center mb-3 mb-md-0">
+                    <img src="emploi.jpg" alt="Formations professionnelles" class="img-fluid rounded-4 shadow-sm" style="max-height: 280px; width: 100%; object-fit: cover;">
+                </div>
+                <div class="col-md-7">
+                    <h2>Formations 100% à l'Américaine</h2>
+                    <p>
+                        Le parcours chez <strong>SMART LIFE FOREVER</strong> commence par une formation intensive dans l’un de nos domaines spécialisés. La durée de la formation s'adapte aux performances du stagiaire, et <strong>chaque candidat est rémunéré</strong> pendant toute la durée de sa formation.
+                    </p>
+                    <p>
+                        L’objectif est de préparer chaque stagiaire à un emploi stable et bien rémunéré au sein de notre structure, avec une intégration professionnelle garantie à l'issue de l'apprentissage.
+                    </p>
+                </div>
+            </div>
 
-            background-color: #0078d7;
-
-            color: #fff;
-
-            padding: 20px 0;
-
-            text-align: center;
-
-        }
-
-        header h1 {
-
-            margin: 0;
-
-        }
-
-        section {
-
-            padding: 20px;
-
-            max-width: 1200px;
-
-            margin: 0 auto;
-
-        }
-
-        section h2 {
-
-            color: #0078d7;
-
-            border-bottom: 2px solid #0078d7;
-
-            padding-bottom: 5px;
-
-            margin-bottom: 15px;
-
-        }
-
-        section p {
-
-            margin-bottom: 20px;
-
-            text-align: justify;
-
-        }
-
-        footer {
-
-            background-color: #0078d7;
-
-            color: #fff;
-
-            text-align: center;
-
-            padding: 10px 0;
-
-            position: fixed;
-
-            width: 100%;
-
-            bottom: 0;
-
-        }
-
-        @media (max-width: 768px) {
-
-            body {
-
-                font-size: 16px;
-
-            }
-
-            section {
-
-                padding: 10px;
-
-            }
-
-        }
-
-    </style>
-    </head>
-      <body>
-
-          <header>
-
-            <h1>Formations - Stages - Emploi</h1>
-    
-        </header>
-    
-        <section>
-    
-            <h2>Formations 100% à l'Americaine</h2>
-    
+            <h2>Nos Domaines de Formation</h2>
             <p>
-              Le parcours chez <strong>SMART LIFE FOREVER</strong> commence par une formation dans l’un de nos domaines spécialisés. La durée de la formation varie en fonction des performances du stagiaire, et chaque candidat est rémunéré pendant toute la durée de sa formation. L’objectif est de préparer chaque stagiaire à un emploi stable et bien rémunéré au sein de notre entreprise, avec une intégration professionnelle garantie à la fin de la formation.
-
-Nos Domaines de Formation
-
-Nous proposons des formations dans plusieurs secteurs clés, afin de répondre aux besoins du marché du travail et de permettre à chaque stagiaire de développer les compétences nécessaires pour exceller. Voici un aperçu détaillé de chaque domaine de formation :
-
-    
+                Nous proposons des cursus complets dans plusieurs secteurs clés afin de répondre aux exigences immédiates du marché :
             </p>
 
             <ul>
+                <li><strong>Publicité &amp; Communication</strong> : Dans un monde ultra-connecté, maîtrisez les compétences clés : élaboration de campagnes percutantes, community management, rédaction publicitaire et analyse de données marketing.</li>
+                <li><strong>Gestion des Ressources Humaines (GRH)</strong> : Formation complète sur le recrutement, la gestion des talents, l’organisation du travail, la législation du travail et la résolution constructive des conflits.</li>
+                <li><strong>Commerce et Vente Directe</strong> : Techniques de négociation, prospection, gestion de la relation client (CRM) et création de stratégies commerciales orientées résultats.</li>
+                <li><strong>Management des Projets</strong> : Méthodologies agiles et traditionnelles, planification stratégique, outils avancés (Microsoft Project) et maîtrise des coûts et délais.</li>
+                <li><strong>Création et Gestion des Entreprises</strong> : Élaboration de business plans solides, gestion financière, démarches administratives et pilotage d'activité pérenne.</li>
+                <li><strong>Informatique et Nouvelles Technologies</strong> : Bureautique avancée (Word, Excel, PowerPoint, Access, SharePoint) et langages de développement web/logiciel (HTML, CSS, JavaScript, PHP, C, C++).</li>
+            </ul>
 
-              <li><strong>Publicité & Communication</strong> : Dans un monde de plus en plus connecté, les compétences en publicité et communication sont essentielles. Nous formons nos stagiaires à l’élaboration de campagnes publicitaires efficaces, à la gestion des réseaux sociaux, à la rédaction de contenu marketing et à l’analyse des données pour optimiser les stratégies de communication. Cette formation prépare les stagiaires à devenir des experts en gestion de l’image de marque et en stratégie de communication.</li>
-  
-              <li><strong>Gestion des Ressources Humaines (GRH)</strong> : La gestion des ressources humaines est un domaine crucial pour le bon fonctionnement de toute entreprise. Nous offrons une formation complète sur le recrutement, la gestion des talents, l’organisation du travail et la gestion des conflits. Nos stagiaires acquerront également une compréhension approfondie des lois et règlements liés au travail, ce qui leur permettra de jouer un rôle clé dans le développement et le bien-être des employés.</li>
-  
-              <li><strong>Commerce et Vente Directe</strong> : La vente directe est un domaine dynamique où les compétences en communication et en négociation sont essentielles. Au cours de cette formation, les stagiaires apprendront les techniques de vente, la gestion des relations clients, et l’analyse des tendances du marché. Ils seront également formés à la création de stratégies commerciales et à l’amélioration de l’expérience client pour maximiser les ventes et les opportunités commerciales.</li>
-              <li><strong> Management des Projets</strong> : Le management des projets est un domaine stratégique qui nécessite une organisation minutieuse et une gestion efficace des ressources. Cette formation permet aux stagiaires de comprendre les étapes clés du management de projet : de la planification à l'exécution en passant par le suivi des résultats. Les stagiaires seront également formés aux outils de gestion de projet, comme Microsoft Project, et apprendront les méthodologies agiles et traditionnelles pour gérer efficacement les projets d’entreprise.</li>
-  
-              <li><strong>Création et Gestion des Entreprises</strong> : Pour ceux qui rêvent de créer leur propre entreprise, nous proposons une formation en création et gestion d’entreprises. Cette formation couvre tous les aspects nécessaires à la création d’une entreprise : l’élaboration d’un business plan, la gestion des finances, le recrutement, et le développement d’une stratégie commerciale. Les stagiaires acquerront des compétences pratiques pour lancer et gérer une entreprise de manière efficace et durable.
+            <div class="row g-4 my-3">
+                <div class="col-md-6">
+                    <div class="p-4 rounded-4" style="background: #eef7f3; border-left: 5px solid var(--brand-green);">
+                        <h4 style="color: var(--brand-navy); font-weight: 700;"><i class="bi bi-award-fill text-success me-2"></i>Nos Stages Rémunérés</h4>
+                        <p style="margin: 0; color: var(--brand-text);">
+                            À l'issue de votre formation, vous recevez une attestation officielle reconnue. Les candidats les plus performants ont l'opportunité unique d'être propulsés à la direction d'une nouvelle agence <strong>SMART LIFE FOREVER</strong>.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="p-4 rounded-4" style="background: #fbf3ea; border-left: 5px solid var(--brand-orange);">
+                        <h4 style="color: var(--brand-navy); font-weight: 700;"><i class="bi bi-briefcase-fill text-warning me-2"></i>Opportunités d'Emploi</h4>
+                        <p style="margin: 0; color: var(--brand-text);">
+                            Rejoignez notre équipe en contrat permanent ou devenez chef d’entreprise indépendant. Notre système est un véritable tremplin vers l'autonomie financière et le leadership entrepreneurial.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-                Le Processus de Stage et d’Emploi
-                
-                Au fur et à mesure de la formation, les stagiaires sont évalués sur leurs performances et leurs progrès. Ceux qui démontrent un potentiel de réussite et une performance exceptionnelle se verront offrir un poste permanent au sein de <strong>SMART LIFE FOREVER</strong>. Chaque stagiaire bénéficie d’un encadrement de qualité et d’opportunités pour développer ses compétences dans un environnement de travail professionnel et stimulant.
-                
-              <li><strong> Informatique et Technologie</strong> : Dans ce domaine, nous offrons une formation approfondie sur les outils informatiques essentiels et les langages de programmation populaires. Les stagiaires apprendront à maîtriser des logiciels comme Microsoft Excel, Word, Access, PowerPoint, et SharePoint. En programmation, nous couvrons des langages comme HTML, PHP, CSS, C, C++, JavaScript et bien d'autres, offrant ainsi une base solide pour une carrière dans l’informatique et le développement logiciel.</li>
-  
-          </ul>
-    
-    
-            <h2>Stages</h2>
-    
-            <p>Après avoir terminé votre formation, vous obtiendrez une attestation de fin de formation qui vous permettra de continuer ailleurs sans toute fois vous tortuerz. De plus, vous avez l'opportunité de devenir chef d'une nouvelle agence <strong>SMART LIFE FOREVER</strong>.</p>
+            <h2 class="mt-4">Immersion en Images</h2>
+            <div class="row g-3 mt-1">
+                <div class="col-md-6">
+                    <img src="photo1.jpg" alt="Session de formation 1" class="img-fluid rounded-4 shadow-sm" style="height: 240px; width: 100%; object-fit: cover;">
+                </div>
+                <div class="col-md-6">
+                    <img src="photo2.jpg" alt="Session de formation 2" class="img-fluid rounded-4 shadow-sm" style="height: 240px; width: 100%; object-fit: cover;">
+                </div>
+            </div>
 
+            <div class="text-center mt-5">
+                <a href="index.html" class="btn btn-primary me-2"><i class="bi bi-house-door-fill me-1"></i> Accueil</a>
+                <a href="contact.html" class="btn btn-brand-orange"><i class="bi bi-send-fill me-1"></i> Postuler maintenant</a>
+            </div>
+        </div>
+    </main>
 
-            <h2>Emploi</h2>
-    
-            <p> Obtenez facilement un emploi chez nous après vote fomation et votre stage et devenez <strong>chef d'entreprise</strong> ici ou ailleurs en contribuant ainsi à l'entrepreneuriat.   En somme, notre système de stage et de formation est une passerelle vers un emploi stable et gratifiant, et chaque stagiaire bénéficie d’une rémunération pendant toute la durée de sa formation, afin d’assurer sa sécurité financière pendant son apprentissage.</p>
-            
-          </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div id="contact">
+                <p><i class="bi bi-telephone-fill"></i> <strong>Téléphone :</strong> +237 675 88 32 75 / +237 697 08 55 15</p>
+                <p><i class="bi bi-geo-alt-fill"></i> <strong>Adresse :</strong> Ngaoundéré, Cameroun</p>
+                <p><i class="bi bi-envelope-fill"></i> <strong>E-mail :</strong> boningkange@gmail.com</p>
+            </div>
+            <div id="policy">
+                <p>
+                    <a href="politique.html" class="text-white text-decoration-underline me-3">Politiques & Confidentialité</a>
+                    | &copy; 2025 <strong>SMART LIFE FOREVER</strong>. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
 
-          <footer>
-      
-              <p>&copy; 2025 SMART LIFE FOREVER. Tous droits réservés.</p>
-      
-          </footer>
-      
-      </body>
-      
-      </html>
-      
-
-    <section>
-
-      <!-- Remplacez cette image par une image de votre choix -->
-
-      <img src="emploi.jpg" alt="Image de stages et formations" style="float: left; width: 20%;">
-      <img src="photo1.jpg" alt="Image de stages et formations" style="float: middle; width: 20%; padding: 150px;">
-      <img src="photo2.jpg" alt="Image de stages et formations" style="float: right; width: 20%;">
-
-
-
-    </section>
-
-  </main>
+    <!-- Bootstrap JS -->
+    <script src="bootstrap.bundle.min.js"></script>
 
 </body>
 
 </html>
-

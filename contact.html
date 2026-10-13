@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous - SMART LIFE FOREVER</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="logo.png" alt="Logo SMART LIFE FOREVER">
+                <span>SMART LIFE <span class="brand-forever">FOREVER</span></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="apropos.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="emploi.html">Emploi &amp; Stages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="personnel.html">Équipe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="calendrier.html">Mon Agenda</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-wrapper" style="padding-top: 100px;">
+        <div class="container">
+            <!-- Header Section (Screenshot Style) -->
+            <div class="contact-hero">
+                <h1>Parlons et <span class="highlight-orange">nous sommes là pour vous</span></h1>
+                <p class="subtitle">
+                    Une question, une demande de formation, un partenariat ou juste envie de nous dire bonjour ? Nous serions ravis de vous lire.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch mt-1">
+                <!-- Left Column: Company Details & Floating Cards -->
+                <div class="col-lg-5 col-md-12 d-flex flex-column justify-content-between">
+                    <div>
+                        <!-- Card 1: Téléphone -->
+                        <div class="contact-info-card">
+                            <div class="contact-icon-badge badge-phone">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">TÉLÉPHONE</div>
+                                <div class="contact-card-value">
+                                    <a href="tel:+237675883275">+237 675 88 32 75</a><br>
+                                    <a href="tel:+237697085515">+237 697 08 55 15</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Email -->
+                        <div class="contact-info-card">
+                            <div class="contact-icon-badge badge-email">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">EMAIL</div>
+                                <div class="contact-card-value">
+                                    <a href="mailto:boningkange@gmail.com">boningkange@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Localisation -->
+                        <div class="contact-info-card">
+                            <div class="contact-icon-badge badge-location">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">LOCALISATION</div>
+                                <div class="contact-card-value">
+                                    <strong>Siège :</strong> Ngaoundéré, Cameroun<br>
+                                    <span style="font-size: 0.9rem; color: #557280;">Agences : Yaoundé • Bertoua • Bafoussam • Tibati • Garoua-Boulaï</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Horaires & Disponibilité -->
+                        <div class="contact-info-card">
+                            <div class="contact-icon-badge badge-hours">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">HORAIRES D'OUVERTURE</div>
+                                <div class="contact-card-value">
+                                    Lundi – Samedi : 08h00 – 18h00<br>
+                                    <span style="font-size: 0.88rem; color: #5a7582;">Support &amp; assistance réactive sous 24h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct WhatsApp Callout -->
+                    <div class="p-3 rounded-4 mt-2 text-center" style="background: rgba(109, 165, 19, 0.12); border: 1px dashed var(--brand-green);">
+                        <p class="mb-0" style="color: var(--brand-navy); font-weight: 600; font-size: 0.95rem;">
+                            <i class="bi bi-whatsapp text-success me-1"></i> Échange direct sur WhatsApp : 
+                            <a href="https://wa.me/237675883275" target="_blank" rel="noopener" class="text-success fw-bold text-decoration-underline">+237 675 88 32 75</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Form Container (Screenshot Style) -->
+                <div class="col-lg-7 col-md-12">
+                    <div class="contact-form-container">
+                        <!-- Alert Box for submission status -->
+                        <div id="form-alert" class="form-status-alert"></div>
+
+                        <form id="contact-form" action="https://formspree.io/f/boningkange@gmail.com" method="POST">
+                            <!-- Anti-spam & subject configuration for Formspree -->
+                            <input type="hidden" name="_subject" value="Nouveau message de contact - SMART LIFE FOREVER">
+                            <input type="text" name="_gotcha" style="display:none">
+
+                            <!-- Row 1: Nom complet & Email -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label-caps" for="name">NOM COMPLET</label>
+                                    <input type="text" id="name" name="name" class="contact-input" placeholder="Marie Dupont" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label-caps" for="email">ADRESSE EMAIL</label>
+                                    <input type="email" id="email" name="_replyto" class="contact-input" placeholder="jane@email.com" required>
+                                </div>
+                            </div>
+
+                            <!-- Row 2: Téléphone & Sujet -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label-caps" for="phone">TÉLÉPHONE (OPTIONNEL)</label>
+                                    <input type="tel" id="phone" name="phone" class="contact-input" placeholder="+237 6XX XX XX XX">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label-caps" for="subject">SUJET</label>
+                                    <select id="subject" name="subject" class="contact-input" required>
+                                        <option value="" disabled selected>Choisir un sujet</option>
+                                        <option value="Formation & Stage">Demande de formation / stage rémunéré</option>
+                                        <option value="Emploi & Recrutement">Opportunité d'emploi / Recrutement</option>
+                                        <option value="Prestation de Services">Prestation de services &amp; Devis</option>
+                                        <option value="Partenariat & Entrepreneuriat">Partenariat &amp; Accompagnement d'entreprise</option>
+                                        <option value="Autre demande">Autre demande générale</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Row 3: Message -->
+                            <div class="mb-4">
+                                <label class="form-label-caps" for="message">MESSAGE</label>
+                                <textarea id="message" name="message" class="contact-input" rows="5" placeholder="Dites-nous comment nous pouvons vous aider..." required></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" id="submit-btn" class="contact-btn-submit">
+                                <i class="bi bi-send-fill"></i>
+                                <span id="btn-text">Envoyer le message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div id="contact">
+                <p><i class="bi bi-telephone-fill"></i> <strong>Téléphone :</strong> +237 675 88 32 75 / +237 697 08 55 15</p>
+                <p><i class="bi bi-geo-alt-fill"></i> <strong>Adresse :</strong> Ngaoundéré, Cameroun</p>
+                <p><i class="bi bi-envelope-fill"></i> <strong>E-mail :</strong> boningkange@gmail.com</p>
+            </div>
+            <div id="policy">
+                <p>
+                    <a href="politique.html" class="text-white text-decoration-underline me-3">Politiques &amp; Confidentialité</a>
+                    | &copy; 2025 <strong>SMART LIFE FOREVER</strong>. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap.bundle.min.js"></script>
+
+    <!-- Formspree Asynchronous Submission Handler -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.getElementById("contact-form");
+            const alertBox = document.getElementById("form-alert");
+            const submitBtn = document.getElementById("submit-btn");
+            const btnText = document.getElementById("btn-text");
+
+            if (!form) return;
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                // UI loading state
+                submitBtn.disabled = true;
+                btnText.textContent = "Envoi en cours...";
+                alertBox.className = "form-status-alert";
+                alertBox.textContent = "";
+
+                const formData = new FormData(form);
+
+                try {
+                    const response = await fetch(form.action, {
+                        method: "POST",
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (response.ok) {
+                        alertBox.className = "form-status-alert success";
+                        alertBox.innerHTML = "<i class='bi bi-check-circle-fill me-2'></i><strong>Merci !</strong> Votre message a bien été transmis à <strong>boningkange@gmail.com</strong>. Notre équipe vous répondra dans les plus brefs délais.";
+                        form.reset();
+                    } else {
+                        const data = await response.json();
+                        if (data && data.errors && data.errors.length > 0) {
+                            alertBox.className = "form-status-alert error";
+                            alertBox.innerHTML = "<i class='bi bi-exclamation-triangle-fill me-2'></i>" + data.errors.map(err => err.message).join(", ");
+                        } else {
+                            // Fallback standard submit if Formspree requires first-time browser confirmation
+                            form.submit();
+                            return;
+                        }
+                    }
+                } catch (error) {
+                    alertBox.className = "form-status-alert error";
+                    alertBox.innerHTML = "<i class='bi bi-exclamation-triangle-fill me-2'></i>Une erreur réseau est survenue. Vous pouvez également nous écrire directement à <a href='mailto:boningkange@gmail.com' class='text-decoration-underline text-dark'>boningkange@gmail.com</a>.";
+                } finally {
+                    submitBtn.disabled = false;
+                    btnText.textContent = "Envoyer le message";
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
+
